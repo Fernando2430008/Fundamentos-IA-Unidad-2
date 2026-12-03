@@ -1,0 +1,981 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-22T13:29:46Z",
+  "title": "Design System: Árboles de expresiones",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta de lectura",
+        "tonalRamp": [
+          "oklch(15.00% 0.0419 249.20)",
+          "oklch(26.43% 0.0419 249.20)",
+          "oklch(37.86% 0.0419 249.20)",
+          "oklch(49.29% 0.0419 249.20)",
+          "oklch(60.71% 0.0419 249.20)",
+          "oklch(72.14% 0.0419 249.20)",
+          "oklch(83.57% 0.0419 249.20)",
+          "oklch(95.00% 0.0419 249.20)"
+        ]
+      },
+      "heading": {
+        "role": "neutral",
+        "displayName": "Tinta de encabezados",
+        "tonalRamp": [
+          "oklch(15.00% 0.0423 249.31)",
+          "oklch(26.43% 0.0423 249.31)",
+          "oklch(37.86% 0.0423 249.31)",
+          "oklch(49.29% 0.0423 249.31)",
+          "oklch(60.71% 0.0423 249.31)",
+          "oklch(72.14% 0.0423 249.31)",
+          "oklch(83.57% 0.0423 249.31)",
+          "oklch(95.00% 0.0423 249.31)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Tinta secundaria",
+        "tonalRamp": [
+          "oklch(15.00% 0.0354 245.56)",
+          "oklch(26.43% 0.0354 245.56)",
+          "oklch(37.86% 0.0354 245.56)",
+          "oklch(49.29% 0.0354 245.56)",
+          "oklch(60.71% 0.0354 245.56)",
+          "oklch(72.14% 0.0354 245.56)",
+          "oklch(83.57% 0.0354 245.56)",
+          "oklch(95.00% 0.0354 245.56)"
+        ]
+      },
+      "node-detail": {
+        "role": "neutral",
+        "displayName": "Tinta de detalle",
+        "tonalRamp": [
+          "oklch(15.00% 0.0423 247.60)",
+          "oklch(26.43% 0.0423 247.60)",
+          "oklch(37.86% 0.0423 247.60)",
+          "oklch(49.29% 0.0423 247.60)",
+          "oklch(60.71% 0.0423 247.60)",
+          "oklch(72.14% 0.0423 247.60)",
+          "oklch(83.57% 0.0423 247.60)",
+          "oklch(95.00% 0.0423 247.60)"
+        ]
+      },
+      "window": {
+        "role": "neutral",
+        "displayName": "Fondo frío",
+        "tonalRamp": [
+          "oklch(15.00% 0.0069 247.90)",
+          "oklch(26.43% 0.0069 247.90)",
+          "oklch(37.86% 0.0069 247.90)",
+          "oklch(49.29% 0.0069 247.90)",
+          "oklch(60.71% 0.0069 247.90)",
+          "oklch(72.14% 0.0069 247.90)",
+          "oklch(83.57% 0.0069 247.90)",
+          "oklch(95.00% 0.0069 247.90)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel blanco",
+        "tonalRamp": [
+          "oklch(15.00% 0.0000 89.88)",
+          "oklch(26.43% 0.0000 89.88)",
+          "oklch(37.86% 0.0000 89.88)",
+          "oklch(49.29% 0.0000 89.88)",
+          "oklch(60.71% 0.0000 89.88)",
+          "oklch(72.14% 0.0000 89.88)",
+          "oklch(83.57% 0.0000 89.88)",
+          "oklch(95.00% 0.0000 89.88)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Papel del lienzo",
+        "tonalRamp": [
+          "oklch(15.00% 0.0034 247.86)",
+          "oklch(26.43% 0.0034 247.86)",
+          "oklch(37.86% 0.0034 247.86)",
+          "oklch(49.29% 0.0034 247.86)",
+          "oklch(60.71% 0.0034 247.86)",
+          "oklch(72.14% 0.0034 247.86)",
+          "oklch(83.57% 0.0034 247.86)",
+          "oklch(95.00% 0.0034 247.86)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Azul de inspección",
+        "tonalRamp": [
+          "oklch(15.00% 0.1598 265.53)",
+          "oklch(26.43% 0.1598 265.53)",
+          "oklch(37.86% 0.1598 265.53)",
+          "oklch(49.29% 0.1598 265.53)",
+          "oklch(60.71% 0.1598 265.53)",
+          "oklch(72.14% 0.1598 265.53)",
+          "oklch(83.57% 0.1598 265.53)",
+          "oklch(95.00% 0.1598 265.53)"
+        ]
+      },
+      "focus-curve": {
+        "role": "primary",
+        "displayName": "Azul de foco y curva",
+        "tonalRamp": [
+          "oklch(15.00% 0.1580 265.33)",
+          "oklch(26.43% 0.1580 265.33)",
+          "oklch(37.86% 0.1580 265.33)",
+          "oklch(49.29% 0.1580 265.33)",
+          "oklch(60.71% 0.1580 265.33)",
+          "oklch(72.14% 0.1580 265.33)",
+          "oklch(83.57% 0.1580 265.33)",
+          "oklch(95.00% 0.1580 265.33)"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Azul de acción",
+        "tonalRamp": [
+          "oklch(15.00% 0.1489 265.14)",
+          "oklch(26.43% 0.1489 265.14)",
+          "oklch(37.86% 0.1489 265.14)",
+          "oklch(49.29% 0.1489 265.14)",
+          "oklch(60.71% 0.1489 265.14)",
+          "oklch(72.14% 0.1489 265.14)",
+          "oklch(83.57% 0.1489 265.14)",
+          "oklch(95.00% 0.1489 265.14)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Azul de acción bajo el puntero",
+        "tonalRamp": [
+          "oklch(15.00% 0.1376 265.33)",
+          "oklch(26.43% 0.1376 265.33)",
+          "oklch(37.86% 0.1376 265.33)",
+          "oklch(49.29% 0.1376 265.33)",
+          "oklch(60.71% 0.1376 265.33)",
+          "oklch(72.14% 0.1376 265.33)",
+          "oklch(83.57% 0.1376 265.33)",
+          "oklch(95.00% 0.1376 265.33)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Borde de campo",
+        "tonalRamp": [
+          "oklch(15.00% 0.0232 248.11)",
+          "oklch(26.43% 0.0232 248.11)",
+          "oklch(37.86% 0.0232 248.11)",
+          "oklch(49.29% 0.0232 248.11)",
+          "oklch(60.71% 0.0232 248.11)",
+          "oklch(72.14% 0.0232 248.11)",
+          "oklch(83.57% 0.0232 248.11)",
+          "oklch(95.00% 0.0232 248.11)"
+        ]
+      },
+      "field-selection": {
+        "role": "primary",
+        "displayName": "Selección de texto",
+        "tonalRamp": [
+          "oklch(15.00% 0.0425 264.99)",
+          "oklch(26.43% 0.0425 264.99)",
+          "oklch(37.86% 0.0425 264.99)",
+          "oklch(49.29% 0.0425 264.99)",
+          "oklch(60.71% 0.0425 264.99)",
+          "oklch(72.14% 0.0425 264.99)",
+          "oklch(83.57% 0.0425 264.99)",
+          "oklch(95.00% 0.0425 264.99)"
+        ]
+      },
+      "button": {
+        "role": "neutral",
+        "displayName": "Superficie de botón",
+        "tonalRamp": [
+          "oklch(15.00% 0.0051 247.88)",
+          "oklch(26.43% 0.0051 247.88)",
+          "oklch(37.86% 0.0051 247.88)",
+          "oklch(49.29% 0.0051 247.88)",
+          "oklch(60.71% 0.0051 247.88)",
+          "oklch(72.14% 0.0051 247.88)",
+          "oklch(83.57% 0.0051 247.88)",
+          "oklch(95.00% 0.0051 247.88)"
+        ]
+      },
+      "button-border": {
+        "role": "neutral",
+        "displayName": "Borde de botón",
+        "tonalRamp": [
+          "oklch(15.00% 0.0176 248.03)",
+          "oklch(26.43% 0.0176 248.03)",
+          "oklch(37.86% 0.0176 248.03)",
+          "oklch(49.29% 0.0176 248.03)",
+          "oklch(60.71% 0.0176 248.03)",
+          "oklch(72.14% 0.0176 248.03)",
+          "oklch(83.57% 0.0176 248.03)",
+          "oklch(95.00% 0.0176 248.03)"
+        ]
+      },
+      "button-hover": {
+        "role": "neutral",
+        "displayName": "Botón bajo el puntero",
+        "tonalRamp": [
+          "oklch(15.00% 0.0160 253.90)",
+          "oklch(26.43% 0.0160 253.90)",
+          "oklch(37.86% 0.0160 253.90)",
+          "oklch(49.29% 0.0160 253.90)",
+          "oklch(60.71% 0.0160 253.90)",
+          "oklch(72.14% 0.0160 253.90)",
+          "oklch(83.57% 0.0160 253.90)",
+          "oklch(95.00% 0.0160 253.90)"
+        ]
+      },
+      "button-hover-border": {
+        "role": "neutral",
+        "displayName": "Borde bajo el puntero",
+        "tonalRamp": [
+          "oklch(15.00% 0.0509 255.17)",
+          "oklch(26.43% 0.0509 255.17)",
+          "oklch(37.86% 0.0509 255.17)",
+          "oklch(49.29% 0.0509 255.17)",
+          "oklch(60.71% 0.0509 255.17)",
+          "oklch(72.14% 0.0509 255.17)",
+          "oklch(83.57% 0.0509 255.17)",
+          "oklch(95.00% 0.0509 255.17)"
+        ]
+      },
+      "button-pressed": {
+        "role": "neutral",
+        "displayName": "Botón pulsado",
+        "tonalRamp": [
+          "oklch(15.00% 0.0274 260.32)",
+          "oklch(26.43% 0.0274 260.32)",
+          "oklch(37.86% 0.0274 260.32)",
+          "oklch(49.29% 0.0274 260.32)",
+          "oklch(60.71% 0.0274 260.32)",
+          "oklch(72.14% 0.0274 260.32)",
+          "oklch(83.57% 0.0274 260.32)",
+          "oklch(95.00% 0.0274 260.32)"
+        ]
+      },
+      "disabled-ink": {
+        "role": "neutral",
+        "displayName": "Tinta deshabilitada",
+        "tonalRamp": [
+          "oklch(15.00% 0.0267 248.26)",
+          "oklch(26.43% 0.0267 248.26)",
+          "oklch(37.86% 0.0267 248.26)",
+          "oklch(49.29% 0.0267 248.26)",
+          "oklch(60.71% 0.0267 248.26)",
+          "oklch(72.14% 0.0267 248.26)",
+          "oklch(83.57% 0.0267 248.26)",
+          "oklch(95.00% 0.0267 248.26)"
+        ]
+      },
+      "disabled-surface": {
+        "role": "neutral",
+        "displayName": "Superficie deshabilitada",
+        "tonalRamp": [
+          "oklch(15.00% 0.0034 247.86)",
+          "oklch(26.43% 0.0034 247.86)",
+          "oklch(37.86% 0.0034 247.86)",
+          "oklch(49.29% 0.0034 247.86)",
+          "oklch(60.71% 0.0034 247.86)",
+          "oklch(72.14% 0.0034 247.86)",
+          "oklch(83.57% 0.0034 247.86)",
+          "oklch(95.00% 0.0034 247.86)"
+        ]
+      },
+      "disabled-border": {
+        "role": "neutral",
+        "displayName": "Borde deshabilitado",
+        "tonalRamp": [
+          "oklch(15.00% 0.0115 252.09)",
+          "oklch(26.43% 0.0115 252.09)",
+          "oklch(37.86% 0.0115 252.09)",
+          "oklch(49.29% 0.0115 252.09)",
+          "oklch(60.71% 0.0115 252.09)",
+          "oklch(72.14% 0.0115 252.09)",
+          "oklch(83.57% 0.0115 252.09)",
+          "oklch(95.00% 0.0115 252.09)"
+        ]
+      },
+      "row-selection": {
+        "role": "primary",
+        "displayName": "Fila seleccionada",
+        "tonalRamp": [
+          "oklch(15.00% 0.0297 269.13)",
+          "oklch(26.43% 0.0297 269.13)",
+          "oklch(37.86% 0.0297 269.13)",
+          "oklch(49.29% 0.0297 269.13)",
+          "oklch(60.71% 0.0297 269.13)",
+          "oklch(72.14% 0.0297 269.13)",
+          "oklch(83.57% 0.0297 269.13)",
+          "oklch(95.00% 0.0297 269.13)"
+        ]
+      },
+      "row-selection-ink": {
+        "role": "primary",
+        "displayName": "Tinta de fila seleccionada",
+        "tonalRamp": [
+          "oklch(15.00% 0.1291 264.48)",
+          "oklch(26.43% 0.1291 264.48)",
+          "oklch(37.86% 0.1291 264.48)",
+          "oklch(49.29% 0.1291 264.48)",
+          "oklch(60.71% 0.1291 264.48)",
+          "oklch(72.14% 0.1291 264.48)",
+          "oklch(83.57% 0.1291 264.48)",
+          "oklch(95.00% 0.1291 264.48)"
+        ]
+      },
+      "table-grid": {
+        "role": "neutral",
+        "displayName": "Rejilla de tabla",
+        "tonalRamp": [
+          "oklch(15.00% 0.0069 247.90)",
+          "oklch(26.43% 0.0069 247.90)",
+          "oklch(37.86% 0.0069 247.90)",
+          "oklch(49.29% 0.0069 247.90)",
+          "oklch(60.71% 0.0069 247.90)",
+          "oklch(72.14% 0.0069 247.90)",
+          "oklch(83.57% 0.0069 247.90)",
+          "oklch(95.00% 0.0069 247.90)"
+        ]
+      },
+      "table-heading": {
+        "role": "neutral",
+        "displayName": "Cabecera de tabla",
+        "tonalRamp": [
+          "oklch(15.00% 0.0051 247.88)",
+          "oklch(26.43% 0.0051 247.88)",
+          "oklch(37.86% 0.0051 247.88)",
+          "oklch(49.29% 0.0051 247.88)",
+          "oklch(60.71% 0.0051 247.88)",
+          "oklch(72.14% 0.0051 247.88)",
+          "oklch(83.57% 0.0051 247.88)",
+          "oklch(95.00% 0.0051 247.88)"
+        ]
+      },
+      "table-heading-ink": {
+        "role": "neutral",
+        "displayName": "Tinta de cabecera",
+        "tonalRamp": [
+          "oklch(15.00% 0.0395 245.99)",
+          "oklch(26.43% 0.0395 245.99)",
+          "oklch(37.86% 0.0395 245.99)",
+          "oklch(49.29% 0.0395 245.99)",
+          "oklch(60.71% 0.0395 245.99)",
+          "oklch(72.14% 0.0395 245.99)",
+          "oklch(83.57% 0.0395 245.99)",
+          "oklch(95.00% 0.0395 245.99)"
+        ]
+      },
+      "table-heading-border": {
+        "role": "neutral",
+        "displayName": "Borde de cabecera",
+        "tonalRamp": [
+          "oklch(15.00% 0.0168 250.85)",
+          "oklch(26.43% 0.0168 250.85)",
+          "oklch(37.86% 0.0168 250.85)",
+          "oklch(49.29% 0.0168 250.85)",
+          "oklch(60.71% 0.0168 250.85)",
+          "oklch(72.14% 0.0168 250.85)",
+          "oklch(83.57% 0.0168 250.85)",
+          "oklch(95.00% 0.0168 250.85)"
+        ]
+      },
+      "splitter": {
+        "role": "neutral",
+        "displayName": "Divisor",
+        "tonalRamp": [
+          "oklch(15.00% 0.0115 252.09)",
+          "oklch(26.43% 0.0115 252.09)",
+          "oklch(37.86% 0.0115 252.09)",
+          "oklch(49.29% 0.0115 252.09)",
+          "oklch(60.71% 0.0115 252.09)",
+          "oklch(72.14% 0.0115 252.09)",
+          "oklch(83.57% 0.0115 252.09)",
+          "oklch(95.00% 0.0115 252.09)"
+        ]
+      },
+      "status": {
+        "role": "neutral",
+        "displayName": "Fondo de estado",
+        "tonalRamp": [
+          "oklch(15.00% 0.0114 252.09)",
+          "oklch(26.43% 0.0114 252.09)",
+          "oklch(37.86% 0.0114 252.09)",
+          "oklch(49.29% 0.0114 252.09)",
+          "oklch(60.71% 0.0114 252.09)",
+          "oklch(72.14% 0.0114 252.09)",
+          "oklch(83.57% 0.0114 252.09)",
+          "oklch(95.00% 0.0114 252.09)"
+        ]
+      },
+      "status-ink": {
+        "role": "neutral",
+        "displayName": "Tinta de estado",
+        "tonalRamp": [
+          "oklch(15.00% 0.0460 246.59)",
+          "oklch(26.43% 0.0460 246.59)",
+          "oklch(37.86% 0.0460 246.59)",
+          "oklch(49.29% 0.0460 246.59)",
+          "oklch(60.71% 0.0460 246.59)",
+          "oklch(72.14% 0.0460 246.59)",
+          "oklch(83.57% 0.0460 246.59)",
+          "oklch(95.00% 0.0460 246.59)"
+        ]
+      },
+      "error-ink": {
+        "role": "tertiary",
+        "displayName": "Tinta de corrección",
+        "tonalRamp": [
+          "oklch(15.00% 0.1394 35.72)",
+          "oklch(26.43% 0.1394 35.72)",
+          "oklch(37.86% 0.1394 35.72)",
+          "oklch(49.29% 0.1394 35.72)",
+          "oklch(60.71% 0.1394 35.72)",
+          "oklch(72.14% 0.1394 35.72)",
+          "oklch(83.57% 0.1394 35.72)",
+          "oklch(95.00% 0.1394 35.72)"
+        ]
+      },
+      "error-surface": {
+        "role": "tertiary",
+        "displayName": "Fondo de corrección",
+        "tonalRamp": [
+          "oklch(15.00% 0.0188 46.81)",
+          "oklch(26.43% 0.0188 46.81)",
+          "oklch(37.86% 0.0188 46.81)",
+          "oklch(49.29% 0.0188 46.81)",
+          "oklch(60.71% 0.0188 46.81)",
+          "oklch(72.14% 0.0188 46.81)",
+          "oklch(83.57% 0.0188 46.81)",
+          "oklch(95.00% 0.0188 46.81)"
+        ]
+      },
+      "invalid-border": {
+        "role": "tertiary",
+        "displayName": "Borde inválido",
+        "tonalRamp": [
+          "oklch(15.00% 0.1463 36.74)",
+          "oklch(26.43% 0.1463 36.74)",
+          "oklch(37.86% 0.1463 36.74)",
+          "oklch(49.29% 0.1463 36.74)",
+          "oklch(60.71% 0.1463 36.74)",
+          "oklch(72.14% 0.1463 36.74)",
+          "oklch(83.57% 0.1463 36.74)",
+          "oklch(95.00% 0.1463 36.74)"
+        ]
+      },
+      "adjustment-ink": {
+        "role": "tertiary",
+        "displayName": "Tinta de ajuste",
+        "tonalRamp": [
+          "oklch(15.00% 0.1044 65.18)",
+          "oklch(26.43% 0.1044 65.18)",
+          "oklch(37.86% 0.1044 65.18)",
+          "oklch(49.29% 0.1044 65.18)",
+          "oklch(60.71% 0.1044 65.18)",
+          "oklch(72.14% 0.1044 65.18)",
+          "oklch(83.57% 0.1044 65.18)",
+          "oklch(95.00% 0.1044 65.18)"
+        ]
+      },
+      "step-error": {
+        "role": "tertiary",
+        "displayName": "Error de operación Qt",
+        "tonalRamp": [
+          "oklch(15.00% 0.1546 29.23)",
+          "oklch(26.43% 0.1546 29.23)",
+          "oklch(37.86% 0.1546 29.23)",
+          "oklch(49.29% 0.1546 29.23)",
+          "oklch(60.71% 0.1546 29.23)",
+          "oklch(72.14% 0.1546 29.23)",
+          "oklch(83.57% 0.1546 29.23)",
+          "oklch(95.00% 0.1546 29.23)"
+        ]
+      },
+      "operator-surface": {
+        "role": "primary",
+        "displayName": "Operador azul claro",
+        "tonalRamp": [
+          "oklch(15.00% 0.0254 268.85)",
+          "oklch(26.43% 0.0254 268.85)",
+          "oklch(37.86% 0.0254 268.85)",
+          "oklch(49.29% 0.0254 268.85)",
+          "oklch(60.71% 0.0254 268.85)",
+          "oklch(72.14% 0.0254 268.85)",
+          "oklch(83.57% 0.0254 268.85)",
+          "oklch(95.00% 0.0254 268.85)"
+        ]
+      },
+      "function-surface": {
+        "role": "secondary",
+        "displayName": "Función ámbar clara",
+        "tonalRamp": [
+          "oklch(15.00% 0.0361 82.18)",
+          "oklch(26.43% 0.0361 82.18)",
+          "oklch(37.86% 0.0361 82.18)",
+          "oklch(49.29% 0.0361 82.18)",
+          "oklch(60.71% 0.0361 82.18)",
+          "oklch(72.14% 0.0361 82.18)",
+          "oklch(83.57% 0.0361 82.18)",
+          "oklch(95.00% 0.0361 82.18)"
+        ]
+      },
+      "function-ink": {
+        "role": "secondary",
+        "displayName": "Tinta de función",
+        "tonalRamp": [
+          "oklch(15.00% 0.1048 65.31)",
+          "oklch(26.43% 0.1048 65.31)",
+          "oklch(37.86% 0.1048 65.31)",
+          "oklch(49.29% 0.1048 65.31)",
+          "oklch(60.71% 0.1048 65.31)",
+          "oklch(72.14% 0.1048 65.31)",
+          "oklch(83.57% 0.1048 65.31)",
+          "oklch(95.00% 0.1048 65.31)"
+        ]
+      },
+      "variable-surface": {
+        "role": "secondary",
+        "displayName": "Variable verde clara",
+        "tonalRamp": [
+          "oklch(15.00% 0.0264 179.04)",
+          "oklch(26.43% 0.0264 179.04)",
+          "oklch(37.86% 0.0264 179.04)",
+          "oklch(49.29% 0.0264 179.04)",
+          "oklch(60.71% 0.0264 179.04)",
+          "oklch(72.14% 0.0264 179.04)",
+          "oklch(83.57% 0.0264 179.04)",
+          "oklch(95.00% 0.0264 179.04)"
+        ]
+      },
+      "variable-ink": {
+        "role": "secondary",
+        "displayName": "Tinta de variable",
+        "tonalRamp": [
+          "oklch(15.00% 0.0795 173.50)",
+          "oklch(26.43% 0.0795 173.50)",
+          "oklch(37.86% 0.0795 173.50)",
+          "oklch(49.29% 0.0795 173.50)",
+          "oklch(60.71% 0.0795 173.50)",
+          "oklch(72.14% 0.0795 173.50)",
+          "oklch(83.57% 0.0795 173.50)",
+          "oklch(95.00% 0.0795 173.50)"
+        ]
+      },
+      "number-ink": {
+        "role": "neutral",
+        "displayName": "Tinta numérica",
+        "tonalRamp": [
+          "oklch(15.00% 0.0353 247.25)",
+          "oklch(26.43% 0.0353 247.25)",
+          "oklch(37.86% 0.0353 247.25)",
+          "oklch(49.29% 0.0353 247.25)",
+          "oklch(60.71% 0.0353 247.25)",
+          "oklch(72.14% 0.0353 247.25)",
+          "oklch(83.57% 0.0353 247.25)",
+          "oklch(95.00% 0.0353 247.25)"
+        ]
+      },
+      "constant-surface": {
+        "role": "secondary",
+        "displayName": "Constante violeta clara",
+        "tonalRamp": [
+          "oklch(15.00% 0.0254 305.85)",
+          "oklch(26.43% 0.0254 305.85)",
+          "oklch(37.86% 0.0254 305.85)",
+          "oklch(49.29% 0.0254 305.85)",
+          "oklch(60.71% 0.0254 305.85)",
+          "oklch(72.14% 0.0254 305.85)",
+          "oklch(83.57% 0.0254 305.85)",
+          "oklch(95.00% 0.0254 305.85)"
+        ]
+      },
+      "constant-ink": {
+        "role": "secondary",
+        "displayName": "Tinta de constante",
+        "tonalRamp": [
+          "oklch(15.00% 0.1416 302.46)",
+          "oklch(26.43% 0.1416 302.46)",
+          "oklch(37.86% 0.1416 302.46)",
+          "oklch(49.29% 0.1416 302.46)",
+          "oklch(60.71% 0.1416 302.46)",
+          "oklch(72.14% 0.1416 302.46)",
+          "oklch(83.57% 0.1416 302.46)",
+          "oklch(95.00% 0.1416 302.46)"
+        ]
+      },
+      "node-border": {
+        "role": "neutral",
+        "displayName": "Borde de nodo",
+        "tonalRamp": [
+          "oklch(15.00% 0.0177 248.04)",
+          "oklch(26.43% 0.0177 248.04)",
+          "oklch(37.86% 0.0177 248.04)",
+          "oklch(49.29% 0.0177 248.04)",
+          "oklch(60.71% 0.0177 248.04)",
+          "oklch(72.14% 0.0177 248.04)",
+          "oklch(83.57% 0.0177 248.04)",
+          "oklch(95.00% 0.0177 248.04)"
+        ]
+      },
+      "tree-connector": {
+        "role": "neutral",
+        "displayName": "Conexión del árbol",
+        "tonalRamp": [
+          "oklch(15.00% 0.0284 249.92)",
+          "oklch(26.43% 0.0284 249.92)",
+          "oklch(37.86% 0.0284 249.92)",
+          "oklch(49.29% 0.0284 249.92)",
+          "oklch(60.71% 0.0284 249.92)",
+          "oklch(72.14% 0.0284 249.92)",
+          "oklch(83.57% 0.0284 249.92)",
+          "oklch(95.00% 0.0284 249.92)"
+        ]
+      },
+      "plot-grid": {
+        "role": "neutral",
+        "displayName": "Rejilla cartesiana",
+        "tonalRamp": [
+          "oklch(15.00% 0.0103 247.94)",
+          "oklch(26.43% 0.0103 247.94)",
+          "oklch(37.86% 0.0103 247.94)",
+          "oklch(49.29% 0.0103 247.94)",
+          "oklch(60.71% 0.0103 247.94)",
+          "oklch(72.14% 0.0103 247.94)",
+          "oklch(83.57% 0.0103 247.94)",
+          "oklch(95.00% 0.0103 247.94)"
+        ]
+      },
+      "plot-axis": {
+        "role": "neutral",
+        "displayName": "Ejes cartesianos",
+        "tonalRamp": [
+          "oklch(15.00% 0.0326 251.41)",
+          "oklch(26.43% 0.0326 251.41)",
+          "oklch(37.86% 0.0326 251.41)",
+          "oklch(49.29% 0.0326 251.41)",
+          "oklch(60.71% 0.0326 251.41)",
+          "oklch(72.14% 0.0326 251.41)",
+          "oklch(83.57% 0.0326 251.41)",
+          "oklch(95.00% 0.0326 251.41)"
+        ]
+      },
+      "plot-border": {
+        "role": "neutral",
+        "displayName": "Marco cartesiano",
+        "tonalRamp": [
+          "oklch(15.00% 0.0157 248.00)",
+          "oklch(26.43% 0.0157 248.00)",
+          "oklch(37.86% 0.0157 248.00)",
+          "oklch(49.29% 0.0157 248.00)",
+          "oklch(60.71% 0.0157 248.00)",
+          "oklch(72.14% 0.0157 248.00)",
+          "oklch(83.57% 0.0157 248.00)",
+          "oklch(95.00% 0.0157 248.00)"
+        ]
+      },
+      "plot-ink": {
+        "role": "neutral",
+        "displayName": "Tinta cartesiana",
+        "tonalRamp": [
+          "oklch(15.00% 0.0376 249.98)",
+          "oklch(26.43% 0.0376 249.98)",
+          "oklch(37.86% 0.0376 249.98)",
+          "oklch(49.29% 0.0376 249.98)",
+          "oklch(60.71% 0.0376 249.98)",
+          "oklch(72.14% 0.0376 249.98)",
+          "oklch(83.57% 0.0376 249.98)",
+          "oklch(95.00% 0.0376 249.98)"
+        ]
+      },
+      "plot-empty": {
+        "role": "tertiary",
+        "displayName": "Mensaje de intervalo vacío",
+        "tonalRamp": [
+          "oklch(15.00% 0.1064 54.43)",
+          "oklch(26.43% 0.1064 54.43)",
+          "oklch(37.86% 0.1064 54.43)",
+          "oklch(49.29% 0.1064 54.43)",
+          "oklch(60.71% 0.1064 54.43)",
+          "oklch(72.14% 0.1064 54.43)",
+          "oklch(83.57% 0.1064 54.43)",
+          "oklch(95.00% 0.1064 54.43)"
+        ]
+      },
+      "plot-marker": {
+        "role": "tertiary",
+        "displayName": "Marcador de parámetros",
+        "tonalRamp": [
+          "oklch(15.00% 0.1359 61.86)",
+          "oklch(26.43% 0.1359 61.86)",
+          "oklch(37.86% 0.1359 61.86)",
+          "oklch(49.29% 0.1359 61.86)",
+          "oklch(60.71% 0.1359 61.86)",
+          "oklch(72.14% 0.1359 61.86)",
+          "oklch(83.57% 0.1359 61.86)",
+          "oklch(95.00% 0.1359 61.86)"
+        ]
+      },
+      "scroll-track": {
+        "role": "neutral",
+        "displayName": "Pista de desplazamiento",
+        "tonalRamp": [
+          "oklch(15.00% 0.0051 247.88)",
+          "oklch(26.43% 0.0051 247.88)",
+          "oklch(37.86% 0.0051 247.88)",
+          "oklch(49.29% 0.0051 247.88)",
+          "oklch(60.71% 0.0051 247.88)",
+          "oklch(72.14% 0.0051 247.88)",
+          "oklch(83.57% 0.0051 247.88)",
+          "oklch(95.00% 0.0051 247.88)"
+        ]
+      },
+      "scroll-handle": {
+        "role": "neutral",
+        "displayName": "Tirador de desplazamiento",
+        "tonalRamp": [
+          "oklch(15.00% 0.0271 248.18)",
+          "oklch(26.43% 0.0271 248.18)",
+          "oklch(37.86% 0.0271 248.18)",
+          "oklch(49.29% 0.0271 248.18)",
+          "oklch(60.71% 0.0271 248.18)",
+          "oklch(72.14% 0.0271 248.18)",
+          "oklch(83.57% 0.0271 248.18)",
+          "oklch(95.00% 0.0271 248.18)"
+        ]
+      },
+      "library-border": {
+        "role": "neutral",
+        "displayName": "Borde de biblioteca",
+        "tonalRamp": [
+          "oklch(15.00% 0.0129 244.27)",
+          "oklch(26.43% 0.0129 244.27)",
+          "oklch(37.86% 0.0129 244.27)",
+          "oklch(49.29% 0.0129 244.27)",
+          "oklch(60.71% 0.0129 244.27)",
+          "oklch(72.14% 0.0129 244.27)",
+          "oklch(83.57% 0.0129 244.27)",
+          "oklch(95.00% 0.0129 244.27)"
+        ]
+      },
+      "navigation-surface": {
+        "role": "neutral",
+        "displayName": "Pestaña en reposo",
+        "tonalRamp": [
+          "oklch(15.00% 0.0132 251.56)",
+          "oklch(26.43% 0.0132 251.56)",
+          "oklch(37.86% 0.0132 251.56)",
+          "oklch(49.29% 0.0132 251.56)",
+          "oklch(60.71% 0.0132 251.56)",
+          "oklch(72.14% 0.0132 251.56)",
+          "oklch(83.57% 0.0132 251.56)",
+          "oklch(95.00% 0.0132 251.56)"
+        ]
+      },
+      "elite-prediction": {
+        "role": "secondary",
+        "displayName": "Naranja de predicción",
+        "tonalRamp": [
+          "oklch(15.00% 0.1368 51.48)",
+          "oklch(26.43% 0.1368 51.48)",
+          "oklch(37.86% 0.1368 51.48)",
+          "oklch(49.29% 0.1368 51.48)",
+          "oklch(60.71% 0.1368 51.48)",
+          "oklch(72.14% 0.1368 51.48)",
+          "oklch(83.57% 0.1368 51.48)",
+          "oklch(95.00% 0.1368 51.48)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "title": {
+        "displayName": "Título de aplicación",
+        "purpose": "Nombre de la aplicación en la cabecera."
+      },
+      "section": {
+        "displayName": "Título de sección",
+        "purpose": "Encabezados de evaluación, árbol, gráfica y pasos."
+      },
+      "body": {
+        "displayName": "Texto de control",
+        "purpose": "Texto común de Qt Widgets."
+      },
+      "label": {
+        "displayName": "Ayuda y estado",
+        "purpose": "Notas, leyendas, métricas y barra de estado."
+      },
+      "result": {
+        "displayName": "Resultado",
+        "purpose": "Resultado de 22 px junto a la expresión, o estado Indefinido."
+      },
+      "expression": {
+        "displayName": "Expresión matemática",
+        "purpose": "QLineEdit monoespaciado para editar la entrada."
+      },
+      "node": {
+        "displayName": "Etiqueta de nodo",
+        "purpose": "Símbolos de hasta cuatro caracteres, dibujados por QPainter."
+      },
+      "node-long": {
+        "displayName": "Etiqueta larga de nodo",
+        "purpose": "Etiquetas de más de cuatro caracteres."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "evaluation-step-interval",
+        "value": "750ms",
+        "purpose": "QTimer avanza pasos o recorridos cada 750 ms por acción voluntaria, con primer avance inmediato. Plegar pasos u ocultar Opciones detiene la reproducción; CollapsibleSection cambia de estado inmediatamente, sin animación de altura."
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Botón primario Qt",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Muestra documental del QPushButton Resolver. El borde específico del primario prevalece al enfocar.",
+      "html": "<button class=\"ds-primary\" type=\"button\">Resolver</button>",
+      "css": ".ds-primary { font-family: 'Segoe UI', sans-serif; font-size: 13px; font-weight: 600; color: #ffffff; background: #2c4ea7; border: 1px solid #2c4ea7; border-radius: 5px; padding: 7px 11px; min-height: 19px; cursor: pointer; } .ds-primary:hover { background: #203d8d; } .ds-primary:active { background: #2c4ea7; } .ds-primary:focus-visible { border: 2px solid #2c4ea7; padding: 6px 10px; outline: none; }"
+    },
+    {
+      "name": "Botón secundario Qt",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Muestra documental del botón secundario para Generar aleatoria, Aplicar gráfica y acciones de las secciones desplegadas.",
+      "html": "<button class=\"ds-secondary\" type=\"button\">Generar aleatoria</button>",
+      "css": ".ds-secondary { font-family: 'Segoe UI', sans-serif; font-size: 13px; color: #24374a; background: #f3f6f9; border: 1px solid #cbd5df; border-radius: 5px; padding: 7px 11px; min-height: 19px; cursor: pointer; } .ds-secondary:hover { background: #e5edf7; border-color: #8fa6c4; } .ds-secondary:active { background: #d3def0; } .ds-secondary:focus-visible { border: 2px solid #3155b5; padding: 6px 10px; outline: none; } .ds-secondary:disabled { color: #7b8997; background: #f2f4f6; border-color: #dde3ea; }"
+    },
+    {
+      "name": "Entrada matemática Qt",
+      "kind": "input",
+      "refersTo": "expression-field",
+      "description": "Muestra documental del QLineEdit de expresión. La tipografía y el padding específicos se mantienen al enfocar.",
+      "html": "<input class=\"ds-expression\" aria-label=\"Expresión matemática\" value=\"(x + 2) * (x - 1)\" spellcheck=\"false\">",
+      "css": ".ds-expression { font-family: 'Cascadia Code', Consolas, monospace; font-size: 19px; color: #24374a; background: #ffffff; border: 1px solid #bbc8d5; border-radius: 5px; padding: 10px; min-height: 21px; width: 320px; } .ds-expression:focus-visible { border: 2px solid #3155b5; outline: none; } .ds-expression::selection { background: #d4e2ff; color: #203e88; } .ds-expression[aria-invalid='true'] { border: 2px solid #b64b2c; }"
+    },
+    {
+      "name": "Campo numérico Qt",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Muestra documental de la base visual de QDoubleSpinBox y QSpinBox en formularios expansibles. Altura máxima usa enteros de 1 a 15 e inicia en 6; Paso Δx usa seis decimales y valor y avance 0.05. Los controles conservan flechas y comportamiento de Qt.",
+      "html": "<input class=\"ds-field\" type=\"number\" aria-label=\"Valor de x\" value=\"2.0000\" step=\"0.5\" min=\"-1000000\" max=\"1000000\">",
+      "css": ".ds-field { font-family: 'Segoe UI', sans-serif; font-size: 13px; color: #24374a; background: #ffffff; border: 1px solid #bbc8d5; border-radius: 5px; padding: 6px 8px; min-height: 21px;  } .ds-field:focus-visible { border: 2px solid #3155b5; padding: 5px 7px; outline: none; } .ds-field::selection { background: #d4e2ff; color: #203e88; }"
+    },
+    {
+      "name": "Panel Qt",
+      "kind": "card",
+      "refersTo": "pane",
+      "description": "Muestra documental de la superficie plana QFrame: márgenes 16/14/16/14, sin borde decorativo ni ancho fijo. El resultado de 22 px se integra bajo la expresión.",
+      "html": "<section class=\"ds-pane\"><span class=\"ds-pane-note\">Resultado</span> <strong class=\"ds-pane-result\">4</strong> <span class=\"ds-pane-note\">x = 2</span></section>",
+      "css": ".ds-pane { font-family: 'Segoe UI', sans-serif; font-size: 13px; color: #24374a; background: #ffffff; padding: 14px 16px; } .ds-pane-title { font-size: 16px; font-weight: 650; } .ds-pane-note { font-size: 12px; color: #586b7c; margin: 10px 0; } .ds-pane-result { font-size: 22px; font-weight: 650; color: #2445a5; }"
+    },
+    {
+      "name": "Nodo del árbol Qt",
+      "kind": "custom",
+      "refersTo": "tree-node-operator",
+      "description": "Muestra documental del QGraphicsEllipseItem. La selección real se sincroniza con el cálculo; el teclado recorre el preorden.",
+      "html": "<div class=\"ds-node-sample\"><button class=\"ds-node\" type=\"button\" aria-label=\"Operador suma\">+</button><button class=\"ds-node ds-node-active\" type=\"button\" aria-label=\"Operador producto seleccionado\" aria-pressed=\"true\">×</button></div>",
+      "css": ".ds-node-sample { display: flex; gap: 20px; padding: 7px; background: #f8fafc; } .ds-node { box-sizing: border-box; width: 56px; height: 56px; padding: 0; border-radius: 50%; border: 1.5px solid #c2ccd6; background: #e6edff; color: #2445a5; font-family: 'Segoe UI', sans-serif; font-size: 12pt; font-weight: 600; cursor: pointer; } .ds-node:hover { cursor: pointer; } .ds-node-active, .ds-node:active { border: 3px solid #2445a5; background: #2445a5; color: #ffffff; } .ds-node:focus-visible { outline: 1.5px dashed #2445a5; outline-offset: 2.5px; }"
+    },
+    {
+      "name": "Tabla de pasos Qt",
+      "kind": "custom",
+      "refersTo": "step-row-selected",
+      "description": "Muestra documental de QTableWidget: lectura, selección de fila y vínculo entre operación y nodo. La implementación conserva navegación y selección nativas.",
+      "html": "<table class=\"ds-steps\"><thead><tr><th>Paso</th><th>Subexpresión</th><th>Operación</th><th>Resultado</th></tr></thead><tbody><tr class=\"ds-step-selected\" tabindex=\"0\" aria-selected=\"true\"><td>1</td><td>(x + 2)</td><td>2 + 2</td><td>4</td></tr></tbody></table>",
+      "css": ".ds-steps { border-collapse: collapse; font-family: 'Segoe UI', sans-serif; font-size: 13px; color: #24374a; background: #ffffff; width: 100%; } .ds-steps th { text-align: left; font-weight: 600; padding: 7px; background: #f4f7fa; color: #53687b; border-bottom: 1px solid #d7e0ea; } .ds-steps td { padding: 4px 9px; border: 1px solid #edf1f5; height: 32px; box-sizing: border-box; } .ds-step-selected { background: #e2eaff; color: #203e88; } .ds-step-selected:focus-visible { outline: 1px dotted #203e88; outline-offset: -1px; }"
+    },
+    {
+      "name": "Opciones y acordeón Qt",
+      "kind": "nav",
+      "refersTo": "options-panel",
+      "description": "Muestra documental de la columna Explorar de ancho 300, oculta al inicio. Opciones es marcable; un acordeón exclusivo revela Variables y dominio, Generación y biblioteca, Árbol y recorridos, Gráfica o Detalle del nodo. Datos y fórmulas tiene su propio espacio. QToolButton usa flecha y foco fuerte; cambia inmediatamente sin animación de altura.",
+      "html": "<div class=\"ds-options\"><button class=\"ds-options-button\" aria-pressed=\"true\" type=\"button\">Opciones</button><div class=\"ds-option-header\">▸ Variables y dominio</div><div class=\"ds-option-header ds-option-open\" tabindex=\"0\" role=\"button\" aria-expanded=\"true\">▾ Generación y biblioteca</div><div class=\"ds-option-content\">Altura máxima: 6</div><div class=\"ds-option-header\">▸ Árbol y recorridos</div><div class=\"ds-option-header\">▸ Gráfica</div><div class=\"ds-option-header\">▸ Detalle del nodo</div></div>",
+      "css": ".ds-options { width: 300px; background: #ffffff; font-family: \"Segoe UI\", sans-serif; font-size: 13px; color: #24374a; } .ds-options-button { font: inherit; border: 1px solid #cbd5df; border-radius: 5px; padding: 7px 11px; background: #e2eaff; color: #203e88; } .ds-options-button:hover { background: #e5edf7; border-color: #8fa6c4; } .ds-options-button:focus-visible { border: 2px solid #3155b5; padding: 6px 10px; outline: none; } .ds-option-header { padding: 10px 6px; border-bottom: 1px solid #dae2e9; font-weight: 600; background: #ffffff; } .ds-option-header:hover, .ds-option-open { background: #f4f7fa; } .ds-option-header:focus-visible { border: 1px solid #3155b5; outline: none; } .ds-option-content { padding: 10px 8px 12px; }"
+    },
+    {
+      "name": "Biblioteca desplegable Qt",
+      "kind": "custom",
+      "refersTo": "operation-list",
+      "description": "Muestra documental de una parte de las 18 operaciones checkables, con módulo %. La lista vive en Generación y biblioteca, admite alturas de 110 a 220 y mantiene Sintaxis y ejemplo plegado al inicio. Selección e inserción son independientes de las marcas del generador.",
+      "html": "<div class=\"ds-library\"><p class=\"ds-library-note\">Operaciones del generador</p><div class=\"ds-library-actions\"><button type=\"button\">Todas</button><button type=\"button\">Ninguna</button></div><div class=\"ds-library-list\"><label class=\"ds-library-item\"><input type=\"checkbox\" checked> Suma</label><label class=\"ds-library-item ds-library-selected\"><input type=\"checkbox\" checked> Módulo (resto)</label><label class=\"ds-library-item\"><input type=\"checkbox\" checked> Potencia</label></div><p class=\"ds-library-note\">11 de 18 para generar</p><details class=\"ds-library-syntax\"><summary>Sintaxis y ejemplo</summary><p>a % b<br>Ejemplo: 7 % 3</p></details><button type=\"button\">Insertar en la expresión</button></div>",
+      "css": ".ds-library { font-family: \"Segoe UI\", sans-serif; font-size: 13px; color: #24374a; background: #ffffff; } .ds-library-note { font-size: 12px; color: #586b7c; margin: 9px 0; } .ds-library-actions { display: flex; gap: 9px; } .ds-library button { font: inherit; background: #f3f6f9; border: 1px solid #cbd5df; border-radius: 5px; padding: 7px 11px; color: #24374a; } .ds-library button:hover { background: #e5edf7; border-color: #8fa6c4; } .ds-library button:active { background: #d3def0; } .ds-library button:focus-visible { border: 2px solid #3155b5; padding: 6px 10px; outline: none; } .ds-library-list { margin-top: 9px; min-height: 110px; max-height: 220px; overflow: auto; border: 1px solid #dae2e9; } .ds-library-item { display: block; padding: 6px 3px; } .ds-library-selected { background: #e2eaff; color: #203e88; } .ds-library-syntax summary { padding: 10px 6px; font-weight: 600; border-bottom: 1px solid #dae2e9; } .ds-library-syntax[open] summary, .ds-library-syntax summary:hover { background: #f4f7fa; } .ds-library-syntax summary:focus-visible { outline: 1px solid #3155b5; }"
+    },
+    {
+      "name": "Datos y fórmulas Qt",
+      "kind": "custom",
+      "refersTo": "data-metric",
+      "description": "Muestra documental de las métricas con CSV importado en el espacio Datos y fórmulas. La columna mide 345; Métricas y Fórmulas separan tareas y el pie conserva exportación y acceso a Evolución. NMSE inicia con energía, permite varianza y explica estados no definidos. Los puntos CSV reutilizan la tinta verde existente.",
+      "html": "<div class=\"ds-csv\"><p class=\"ds-csv-note\">datos_demo.csv<br>7 puntos</p><nav class=\"ds-csv-tabs\" aria-label=\"Datos: métricas o fórmulas guardadas\"><button class=\"ds-csv-active\" type=\"button\" aria-current=\"page\">Métricas</button><button type=\"button\">Fórmulas</button></nav><dl class=\"ds-csv-metrics\"><dt>MSE</dt><dd>0.01571428571</dd><dt>NMSE</dt><dd>0.0009188873111</dd><dt>RMSE</dt><dd>0.1253566341</dd><dt>R²</dt><dd>0.9990222967</dd></dl><label class=\"ds-csv-note\">NMSE <select aria-label=\"Normalización de NMSE\"><option>Energía (pizarrón)</option><option>Varianza</option></select></label><p class=\"ds-csv-note\">Diferencia: f(x) − y<br>NMSE = Σ(error²) / Σ(y²)</p><div class=\"ds-csv-footer\"><button type=\"button\">Exportar datos y predicciones CSV</button><button type=\"button\">Buscar ecuación con evolución</button></div></div>",
+      "css": ".ds-csv { width: 345px; font-family: \"Segoe UI\", sans-serif; font-size: 13px; color: #24374a; background: #ffffff; } .ds-csv-note { font-size: 12px; color: #586b7c; margin: 10px 0; } .ds-csv-metrics { display: grid; grid-template-columns: max-content auto; gap: 9px; } .ds-csv-metrics dd { margin: 0; user-select: text; } .ds-csv button { font: inherit; background: #f3f6f9; color: #24374a; border: 1px solid #cbd5df; border-radius: 5px; padding: 7px 11px; cursor: pointer; } .ds-csv button:hover { background: #e5edf7; border-color: #8fa6c4; } .ds-csv button:active { background: #d3def0; } .ds-csv button:focus-visible { outline: 2px solid #3155b5; outline-offset: -2px; } .ds-csv-tabs { display: flex; gap: 3px; } .ds-csv-tabs button { background: #e3eaf2; padding: 9px 15px; border: 0; border-bottom: 2px solid transparent; border-radius: 0; } .ds-csv-tabs button.ds-csv-active { background: #ffffff; color: #2445a5; border-bottom-color: #3155b5; } .ds-csv-tabs button:hover { background: #f4f7fa; } .ds-csv select { font: inherit; background: #ffffff; color: #24374a; border: 1px solid #bbc8d5; border-radius: 5px; padding: 6px 8px; } .ds-csv select:focus-visible { outline: 2px solid #3155b5; } .ds-csv-footer { display: grid; gap: 6px; margin-top: 24px; }"
+    },
+    {
+      "name": "Espacios de trabajo Qt",
+      "kind": "nav",
+      "refersTo": "workspace-tab",
+      "description": "Muestra documental de QTabBar: Explorar, Datos y fórmulas y Evolución. QTabWidget reutiliza este tratamiento en las pestañas internas.",
+      "html": "<nav class=\"ds-workspaces\" aria-label=\"Espacios de trabajo\"><button type=\"button\">Explorar</button><button type=\"button\">Datos y fórmulas</button><button class=\"ds-workspace-active\" type=\"button\" aria-current=\"page\">Evolución</button></nav>",
+      "css": ".ds-workspaces { display: flex; font-family: \"Segoe UI\", sans-serif; font-size: 13px; color: #24374a; gap: 3px; } .ds-workspaces button { flex: 1; font: inherit; color: inherit; border: 0; border-bottom: 2px solid transparent; background: #e3eaf2; padding: 9px 15px; cursor: pointer; } .ds-workspaces button.ds-workspace-active { color: #2445a5; background: #ffffff; border-bottom-color: #3155b5; } .ds-workspaces button:hover { background: #f4f7fa; } .ds-workspaces button:focus-visible { outline: 2px solid #3155b5; outline-offset: -2px; }"
+    },
+    {
+      "name": "Leyenda evolutiva Qt",
+      "kind": "custom",
+      "refersTo": "evolution-prediction",
+      "description": "Muestra documental de la leyenda exterior de dos columnas: Élite o Individuo y Puntos objetivo, con símbolos opacos y sin duplicar las predicciones. Los puntos sin borde conservan todos los datos y ajustan tamaño y opacidad según densidad; la barra de Matplotlib permanece visible en Evolución.",
+      "html": "<section class=\"ds-evolution\"><p>Élite · generación 8 · individuo #361</p><div class=\"ds-evolution-legend\"><span><i class=\"ds-prediction-point\"></i>Élite</span><span><i class=\"ds-csv-point\"></i>Puntos objetivo</span></div><p class=\"ds-evolution-note\">Generación 8 · verde: objetivo · naranja: predicción en cada x</p><button class=\"ds-elite-tree\" type=\"button\" aria-expanded=\"false\">▸ Árbol del élite</button><p class=\"ds-evolution-note\">MSE: 0.001586406066 · NMSE: 0.0001183885124<br>RMSE: 0.03982971335 · R²: 0.9998720664</p></section>",
+      "css": ".ds-evolution { font-family: \"Segoe UI\", sans-serif; font-size: 13px; color: #24374a; background: #ffffff; padding: 12px; } .ds-evolution-legend { display: flex; gap: 16px; flex-wrap: wrap; } .ds-evolution-legend span { display: inline-flex; align-items: center; gap: 6px; } .ds-evolution-legend i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; } .ds-csv-point { background: #146452; } .ds-prediction-point { width: 22px; height: 0; border-top: 2px solid #b45b18; border-radius: 0; } .ds-evolution-note { font-size: 12px; color: #586b7c; } .ds-elite-tree { width: 100%; text-align: left; font: inherit; font-weight: 600; color: #24374a; background: #ffffff; border: 0; border-bottom: 1px solid #dae2e9; padding: 10px 6px; cursor: pointer; } .ds-elite-tree:hover { background: #f4f7fa; } .ds-elite-tree:focus-visible { outline: 1px solid #3155b5; outline-offset: -1px; }"
+    },
+    {
+      "name": "Función objetivo de Evolución Qt",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Editor superior para generar observaciones x,y de una función con intervalo y paso. Enter o Generar puntos aplica el objetivo; la población empieza aleatoria. Un error conserva los datos y los cambios pendientes exigen volver a generar. Copiar de Explorar es explícito; el borrador persiste al navegar y se guarda en sesión junto al rango, paso y firma aplicada. Se bloquea durante la búsqueda y reutiliza el estilo de campos y errores.",
+      "html": "<section class=\"ds-target-formula\"><div class=\"ds-target-formula-row\"><label for=\"ds-target-source\">Función objetivo</label><input id=\"ds-target-source\" class=\"ds-target-source\" aria-label=\"Función para generar los puntos objetivo\" placeholder=\"Ej.: 6.87 + 11*cos(7.23*x^3)\"><button class=\"ds-target-generate\" type=\"button\">Generar puntos</button><button type=\"button\">Copiar de Explorar</button></div><div class=\"ds-target-sampling\"><label>Desde <input type=\"number\" value=\"-10.000000\" step=\"0.000001\" aria-label=\"Inicio de los puntos objetivo\"></label><label>Hasta <input type=\"number\" value=\"10.000000\" step=\"0.000001\" aria-label=\"Final de los puntos objetivo\"></label><label>Paso Δx <input type=\"number\" value=\"0.001000\" step=\"0.001000\" min=\"0.000001\" aria-label=\"Paso de los puntos objetivo\"></label></div><p class=\"ds-target-note\">Genera puntos de esta función o importa un CSV en Configuración.</p></section>",
+      "css": ".ds-target-formula { font-family: \"Segoe UI\", sans-serif; font-size: 13px; color: #24374a; background: #ffffff; padding: 10px 12px; } .ds-target-formula-row { display: flex; align-items: center; gap: 6px; } .ds-target-formula input { color: #24374a; background: #ffffff; border: 1px solid #bbc8d5; border-radius: 5px; padding: 6px 8px; min-height: 21px; } .ds-target-source { flex: 1; min-width: 0; font-family: \"Cascadia Code\", Consolas, monospace; font-size: 15px; } .ds-target-formula input:focus-visible { border: 2px solid #3155b5; padding: 5px 7px; outline: none; } .ds-target-formula input::selection { color: #203e88; background: #d4e2ff; } .ds-target-source[aria-invalid=\"true\"] { border: 2px solid #b64b2c; } .ds-target-formula button { font: inherit; color: #24374a; background: #f3f6f9; border: 1px solid #cbd5df; border-radius: 5px; padding: 7px 11px; cursor: pointer; } .ds-target-formula button:hover { background: #e5edf7; border-color: #8fa6c4; } .ds-target-formula button:active { background: #d3def0; } .ds-target-formula button:focus-visible { outline: 2px solid #3155b5; outline-offset: -2px; } .ds-target-formula .ds-target-generate { background: #2c4ea7; border-color: #2c4ea7; color: #ffffff; font-weight: 600; } .ds-target-formula .ds-target-generate:hover { background: #203d8d; } .ds-target-sampling { display: flex; align-items: center; gap: 6px; margin-top: 6px; } .ds-target-sampling input { width: 110px; font: inherit; } .ds-target-note { margin: 6px 0 0; font-size: 12px; color: #586b7c; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El cuaderno de laboratorio",
+    "overview": "Una aplicación de escritorio nativa para Windows, construida con Qt Widgets y el estilo Fusion. Su material visual es un cuaderno de laboratorio: superficies claras, tinta azul y categorías suaves que permiten reconocer la estructura matemática sin competir con ella.\n\nLa interfaz separa exploración, comparación de datos y búsqueda evolutiva en espacios de trabajo. Dentro de cada tarea, los controles secundarios se revelan mediante Opciones, pestañas y secciones plegables; el árbol, los pasos y los datos conservan vínculos claros entre selección, cálculo y representación. La profundidad procede del contraste entre superficies y trazos, con convenciones del escritorio.",
+    "keyCharacteristics": [
+      "Superficies blancas sobre un fondo gris frío, sin sombras añadidas.",
+      "Tipografía Segoe UI y entrada matemática monoespaciada.",
+      "Azul tinta para acción, resultado, selección y foco; verde para puntos objetivo y naranja para predicciones evolutivas.",
+      "Tres espacios de trabajo, Opciones ocultas al inicio y detalles plegables.",
+      "Áreas desplazables que preservan los mínimos de los controles.",
+      "Movimiento discreto y voluntario que enlaza cada paso con su nodo."
+    ],
+    "rules": [
+      {
+        "name": "The Shared Ink Rule",
+        "body": "El azul identifica acción y estado; las categorías conservan sus fondos suaves hasta que un nodo queda activo.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Laboratory Rule",
+        "body": "Las superficies se separan por tono, espacio y borde. No se añaden sombras decorativas.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do mantener expresión, resultado, árbol y gráfica como contenido inicial.",
+      "Do revelar herramientas mediante Opciones y secciones plegables con foco visible.",
+      "Do mostrar ajustes de raíces y errores mediante texto además de color.",
+      "Do mantener accesibles los controles mediante desplazamiento al abrir secciones o mostrar avisos.",
+      "Do mostrar métricas CSV solo con datos importados y explicar los estados no definidos.",
+      "Do iniciar la reproducción únicamente por acción del usuario y detenerla al plegar los pasos."
+    ],
+    "donts": [
+      "Don't volver a distribuir todos los controles secundarios de forma permanente alrededor de los lienzos.",
+      "Don't ocultar una raíz ajustada ni confundir valor absoluto con dominio real estricto.",
+      "Don't omitir observaciones inválidas para obtener métricas aparentes.",
+      "Don't añadir sombras, degradados ni movimiento automático ajenos al sistema.",
+      "Don't comprimir los controles bajo sus mínimos ni sustituir divisiones entre cero por épsilon."
+    ]
+  }
+}

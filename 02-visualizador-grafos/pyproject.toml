@@ -1,0 +1,9 @@
+[project]
+name = "graph-explorer"
+version = "0.1.0"
+description = "Aplicación nativa para explorar algoritmos de caminos mínimos"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

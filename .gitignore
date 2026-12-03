@@ -1,0 +1,27 @@
+# Entornos virtuales y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Empaquetado y artefactos temporales
+build/
+dist/
+*.spec
+tmp/
+output/
+*.log
+
+# Capturas de revisión visual
+.impeccable/review/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

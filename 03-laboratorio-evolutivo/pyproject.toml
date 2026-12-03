@@ -1,0 +1,10 @@
+[project]
+name = "laboratorio-evolutivo"
+version = "1.0.0"
+description = "Algoritmos genéticos con codificación binaria, real (BLX-alpha/aritmético/gaussiana) y N-Reinas"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2,<3", "matplotlib>=3.9,<4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
